@@ -1,0 +1,462 @@
+@import "tailwindcss";
+
+/* =====================================================
+   SERVICE PAGE
+===================================================== */
+
+.service-page {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   COMMON
+===================================================== */
+
+.service-container {
+  width: min(1280px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.service-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 16px;
+
+  border-radius: 999px;
+
+  background: var(--coral-soft);
+  color: var(--coral);
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--muted-foreground);
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.services-hero {
+  position: relative;
+  padding: 120px 0 140px;
+}
+
+.services-hero::before {
+  content: "";
+  position: absolute;
+
+  width: 600px;
+  height: 600px;
+
+  top: -180px;
+  right: -120px;
+
+  border-radius: 999px;
+
+  background: radial-gradient(
+    circle,
+    rgba(255, 125, 92, 0.14),
+    transparent 70%
+  );
+
+  pointer-events: none;
+}
+
+.services-hero-content {
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.services-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 6.8rem);
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  color: var(--ink);
+}
+
+.services-hero h1 span {
+  color: var(--coral);
+}
+
+.services-hero p {
+  max-width: 760px;
+  margin: 28px auto 0;
+
+  font-size: 19px;
+  line-height: 1.8;
+
+  color: var(--muted-foreground);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+
+  margin-top: 40px;
+}
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.services-intro {
+  padding: 120px 0;
+}
+
+.services-intro-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.services-intro h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1;
+}
+
+.services-intro p {
+  font-size: 18px;
+  line-height: 1.9;
+  color: var(--muted-foreground);
+}
+
+/* =====================================================
+   SERVICES GRID
+===================================================== */
+
+.services-grid {
+  padding: 120px 0;
+}
+
+.services-grid-wrap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.service-card {
+  position: relative;
+
+  background: var(--card);
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+
+  border-radius: 32px;
+
+  padding: 32px;
+
+  overflow: hidden;
+
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(255, 125, 92, 0.25);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.08);
+}
+
+.service-card-icon {
+  width: 68px;
+  height: 68px;
+
+  border-radius: 20px;
+
+  background: var(--surface-2);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 24px;
+}
+
+.service-card h3 {
+  font-family: var(--font-display);
+  font-size: 28px;
+
+  margin-bottom: 14px;
+}
+
+.service-card p {
+  color: var(--muted-foreground);
+  line-height: 1.8;
+}
+
+/* =====================================================
+   PROCESS
+===================================================== */
+
+.service-process {
+  padding: 140px 0;
+  background: var(--surface-2);
+}
+
+.process-grid {
+  margin-top: 70px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.process-card {
+  background: var(--background);
+
+  border-radius: 30px;
+
+  padding: 32px;
+
+  position: relative;
+}
+
+.process-number {
+  font-family: var(--font-display);
+  font-size: 72px;
+
+  line-height: 1;
+
+  color: rgba(255, 125, 92, 0.2);
+}
+
+.process-card h3 {
+  margin-top: 18px;
+  font-size: 22px;
+}
+
+.process-card p {
+  margin-top: 12px;
+  color: var(--muted-foreground);
+  line-height: 1.7;
+}
+
+/* =====================================================
+   FABRIC CARE
+===================================================== */
+
+.fabric-care {
+  padding: 140px 0;
+}
+
+.fabric-care-box {
+  background: var(--ink);
+  color: white;
+
+  border-radius: 42px;
+
+  padding: 80px;
+}
+
+.fabric-care h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 4.5rem);
+
+  color: white;
+}
+
+.fabric-care p {
+  margin-top: 20px;
+  line-height: 1.9;
+  color: rgba(255,255,255,.72);
+}
+
+/* =====================================================
+   BENEFITS
+===================================================== */
+
+.why-us {
+  padding: 120px 0;
+}
+
+.why-grid {
+  margin-top: 70px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.why-card {
+  background: var(--card);
+
+  border-radius: 28px;
+
+  padding: 32px;
+
+  font-weight: 600;
+
+  border: 1px solid rgba(0,0,0,.08);
+
+  transition: all .3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+}
+
+/* =====================================================
+   FAQ
+===================================================== */
+
+.service-faq {
+  padding: 140px 0;
+}
+
+.faq-wrap {
+  max-width: 900px;
+  margin: auto;
+}
+
+.faq-item {
+  padding: 28px 0;
+
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.faq-item h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.faq-item p {
+  color: var(--muted-foreground);
+  line-height: 1.8;
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 1024px) {
+
+  .services-grid-wrap,
+  .process-grid,
+  .why-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .services-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .services-grid-wrap,
+  .process-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fabric-care-box {
+    padding: 40px 28px;
+  }
+
+  .services-hero {
+    padding: 90px 0;
+  }
+
+  .services-intro,
+  .services-grid,
+  .service-process,
+  .fabric-care,
+  .why-us,
+  .service-faq {
+    padding: 90px 0;
+  }
+}
+
+.service-page {
+  background: var(--background);
+}
+
+.service-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.service-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at top right,
+      oklch(0.72 0.18 38 / 0.08),
+      transparent 40%
+    );
+  pointer-events: none;
+}
+
+.service-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 32px;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-badge {
+  background: oklch(0.72 0.18 38 / 0.1);
+  border: 1px solid oklch(0.72 0.18 38 / 0.25);
+  color: var(--coral);
+}
+
+.service-number {
+  font-family: "Fraunces", serif;
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--coral);
+  opacity: 0.18;
+}
+
+.service-glow {
+  position: relative;
+}
+
+.service-glow::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: oklch(0.72 0.18 38 / 0.08);
+  border-radius: 999px;
+  filter: blur(80px);
+  top: -50px;
+  right: -50px;
+  pointer-events: none;
+}
