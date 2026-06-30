@@ -1,0 +1,222 @@
+/* ==========================
+   TESTIMONIALS
+========================== */
+
+.about-testimonials {
+  padding: 120px 20px;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-testimonials::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 320px;
+  height: 320px;
+  background: var(--coral);
+  opacity: 0.15;
+  border-radius: 999px;
+  filter: blur(80px);
+}
+
+.about-testimonials::after {
+  content: "";
+  position: absolute;
+  bottom: -120px;
+  left: -120px;
+  width: 320px;
+  height: 320px;
+  background: var(--butter);
+  opacity: 0.15;
+  border-radius: 999px;
+  filter: blur(80px);
+}
+
+.about-testimonials h2 {
+  text-align: center;
+  font-family: "Fraunces", serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1;
+  margin-bottom: 70px;
+}
+
+.about-testimonial-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.about-testimonial-card {
+  background: var(--background);
+  color: var(--foreground);
+  padding: 32px;
+  border-radius: 32px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.12);
+  transition: all .3s ease;
+  position: relative;
+}
+
+.about-testimonial-card:nth-child(1) {
+  transform: rotate(-2deg);
+}
+
+.about-testimonial-card:nth-child(2) {
+  transform: rotate(1deg);
+}
+
+.about-testimonial-card:nth-child(3) {
+  transform: rotate(-1deg);
+}
+
+.about-testimonial-card:hover {
+  transform: translateY(-8px);
+}
+
+.about-testimonial-card svg {
+  color: var(--coral);
+  width: 32px;
+  height: 32px;
+  margin-bottom: 18px;
+}
+
+.about-testimonial-card p {
+  font-size: 20px;
+  line-height: 1.6;
+  font-family: "Fraunces", serif;
+}
+
+.about-testimonial-meta {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(0,0,0,.08);
+}
+
+.about-testimonial-meta strong {
+  display: block;
+  font-size: 14px;
+}
+
+.about-testimonial-meta span {
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.about-booking {
+  padding: 100px 20px;
+}
+
+.booking-card {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--ink);
+  color: var(--background);
+  border-radius: 40px;
+  padding: 60px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.25);
+}
+
+.booking-card h2 {
+  font-family: "Fraunces", serif;
+  font-size: clamp(2.5rem,4vw,4rem);
+  line-height: 1;
+}
+
+.booking-grid {
+  margin-top: 40px;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2,1fr);
+}
+
+.booking-grid input,
+.booking-grid select {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.15);
+  color: white;
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.booking-submit {
+  grid-column: span 2;
+  background: var(--coral);
+  color: white;
+  border: 0;
+  border-radius: 18px;
+  padding: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.about-cta-wrapper {
+  padding: 0 20px 100px;
+}
+
+.about-cta {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: var(--ink);
+  color: var(--background);
+  border-radius: 48px;
+  padding: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .08;
+  background-image:
+    radial-gradient(var(--butter) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.about-cta h2 {
+  font-family: "Fraunces", serif;
+  font-size: clamp(3rem,7vw,6rem);
+  line-height: .95;
+  letter-spacing: -.03em;
+  position: relative;
+}
+
+.about-cta h2 em {
+  color: var(--butter);
+  font-style: italic;
+}
+
+.about-cta p {
+  margin-top: 24px;
+  max-width: 600px;
+  color: rgba(255,255,255,.7);
+  position: relative;
+}
+
+.about-cta-buttons {
+  margin-top: 36px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.about-cta-primary {
+  background: var(--coral);
+  color: white;
+  padding: 16px 32px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.about-cta-secondary {
+  background: #25D366;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 999px;
+  font-weight: 700;
+}
