@@ -59,14 +59,12 @@ export function ServicesGrid() {
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Heading */}
         <div className="text-center max-w-4xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coral)] font-mono-cap text-[11px] mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coraldark)] font-mono-cap text-[15px] mb-6">
             Our Laundry Services
           </div>
 
           <h2 className="font-display text-[clamp(2.8rem,5vw,5rem)] leading-[0.95] tracking-[-0.03em]">
-            Complete fabric care
-            <br />
-            for every lifestyle.
+            Complete fabric care for every lifestyle.
           </h2>
 
           <p className="mt-6 text-lg text-muted-foreground max-2xl mx-auto leading-relaxed">

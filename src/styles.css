@@ -60,6 +60,7 @@
   --primary-foreground: oklch(0.99 0.01 95);
   /* Coral accent for energy & CTAs */
   --coral: oklch(0.72 0.18 38);
+   --coraldark:rgb(109, 25, 0);
   /* warm coral */
   --butter: oklch(0.88 0.13 95);
   /* sunny butter */

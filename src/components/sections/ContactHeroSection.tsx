@@ -22,7 +22,7 @@ export function ContactHero() {
         {/* LEFT CONTENT */}
         <div className="lg:col-span-7">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coral)] font-mono-cap text-[11px] uppercase tracking-[0.12em] mb-6 md:mb-8">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coraldark)] font-mono-cap text-[15px] uppercase tracking-[0.12em] mb-6 md:mb-8">
             <span className="w-2 h-2 rounded-full bg-[var(--coral)] animate-pulse" />
             Contact
           </div>

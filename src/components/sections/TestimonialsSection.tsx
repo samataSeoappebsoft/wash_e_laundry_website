@@ -16,8 +16,9 @@ export function Testimonials() {
 
       <div className="relative max-w-7xl mx-auto">
         <div className="flex items-end justify-between mb-14 gap-6 flex-wrap">
-          <h2 className="font-display font-medium text-4xl md:text-6xl leading-[1.02] tracking-[-0.03em] max-w-2xl">
-            Real customers, <em className="italic text-[var(--butter)]">honest words</em>.
+          <h2 className="font-display font-medium text-4xl md:text-6xl leading-[1.02] tracking-[-0.03em] max-w-2xl text-[var(--background)]">
+            <span className="text-[var(--background)]">Real customers,</span>{" "}
+            <em className="italic text-[var(--butter)]">honest words</em>.
           </h2>
           <div className="flex items-center gap-1.5">
             <div className="flex text-[var(--butter)]">

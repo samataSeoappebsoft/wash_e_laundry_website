@@ -22,14 +22,14 @@ export function ServiceProcess() {
       icon: InspectionPanel,
       title: "Sorting & Inspection",
       description:
-        "Every item gets a once-over before it goes anywhere near water / Solvent. Fabric type, colour, stains, special labels — nothing gets missed.",
+        "Every item gets a once-over before it goes anywhere near water / Solvent. Fabric type, colour, stains, special labels nothing gets missed.",
     },
     {
       number: "03",
       icon: TowelRack,
       title: "Pre-Treatment",
       description:
-        "Tough stains don't get ignored. They get dealt with — before the main wash, not after.",
+        "Tough stains don't get ignored. They get dealt with before the main wash, not after.",
     },
     {
       number: "04",
@@ -50,7 +50,7 @@ export function ServiceProcess() {
       icon: ShieldCheck,
       title: "Quality Check",
       description:
-        "We check everything before it's packed. If something's not right, it doesn't leave — simple as that.",
+        "We check everything before it's packed. If something's not right, it doesn't leave simple as that.",
     },
     {
       number: "07",
@@ -72,14 +72,12 @@ export function ServiceProcess() {
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coral)] font-mono-cap text-[11px] mb-6">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coraldark)] font-mono-cap text-[15px] mb-6">
             Simple Process
           </div>
 
           <h2 className="font-display text-[clamp(2.8rem,5vw,5rem)] leading-[0.95] tracking-[-0.03em]">
-            Laundry service
-            <br />
-            made effortless.
+            Laundry service made effortless.
           </h2>
 
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
@@ -105,24 +103,28 @@ export function ServiceProcess() {
                   </div>
 
                   {/* Card */}
-                  <div className="mt-8 bg-[var(--card)] rounded-[32px] p-8 border border-[var(--ink)]/10 shadow-soft hover:-translate-y-2 hover:shadow-pop transition-all duration-300">
-                    <div className="w-14 h-14 rounded-2xl bg-[var(--coral)]/10 flex items-center justify-center">
-                      <Icon
-                        className="w-7 h-7 text-[var(--coral)]"
-                        strokeWidth={1.8}
-                      />
-                    </div>
+<div className="mt-8 h-[450px] flex flex-col rounded-[32px] border border-[var(--ink)]/10 bg-[var(--card)] p-8 shadow-soft transition-all duration-300 hover:-translate-y-2 hover:shadow-pop">
+  <div className="w-14 h-14 rounded-2xl bg-[var(--coral)]/10 flex items-center justify-center flex-shrink-0">
+    <Icon
+      className="w-7 h-7 text-[var(--coral)]"
+      strokeWidth={1.8}
+    />
+  </div>
 
-                    <h3 className="mt-6 font-display text-2xl">{step.title}</h3>
+  <h3 className="mt-6 font-display text-2xl">
+    {step.title}
+  </h3>
 
-                    <p className="mt-4 text-muted-foreground leading-relaxed">
-                      {step.description}
-                    </p>
+  <p className="mt-4 flex-1 text-muted-foreground leading-relaxed">
+    {step.description}
+  </p>
 
-                    {index !== steps.length - 1 && (
-                      <div className="mt-6 flex items-center gap-2 text-[var(--primary)] font-medium"></div>
-                    )}
-                  </div>
+  {index !== steps.length - 1 && (
+    <div className="mt-6 flex items-center gap-2 text-[var(--primary)] font-medium">
+      {/* Optional content */}
+    </div>
+  )}
+</div>
                 </div>
               );
             })}
@@ -138,7 +140,7 @@ export function ServiceProcess() {
 
             <div className="relative p-10 md:p-16">
               <div className="text-center max-w-3xl mx-auto">
-                <span className="font-mono-cap text-[11px] text-[var(--butter)]">
+                <span className="font-mono-cap text-[15px] text-[var(--butter)]">
                   SERVICE ADVANTAGES
                 </span>
 

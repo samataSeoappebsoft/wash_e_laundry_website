@@ -53,13 +53,13 @@ export function GalleryBeforeAfter() {
         {/* Heading */}
 
         <div className="text-center max-w-3xl mx-auto">
-          <span className="font-mono-cap text-[11px] text-[var(--coral)]">
+          <span className="font-mono-cap text-[15px] text-[var(--coraldark)]">
             BEFORE & AFTER
           </span>
 
           <h2 className="mt-4 font-display text-[clamp(2.5rem,5vw,4.5rem)] leading-[0.95]">
             Visible transformations.
-            <br />
+
             Real results.
           </h2>
 
@@ -108,7 +108,7 @@ export function GalleryBeforeAfter() {
               {/* Content */}
 
               <div>
-                <span className="font-mono-cap text-[11px] text-[var(--coral)]">
+                <span className="font-mono-cap text-[15px] text-[var(--coraldark)]">
                   TRANSFORMATION
                 </span>
 

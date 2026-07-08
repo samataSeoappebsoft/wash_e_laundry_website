@@ -145,39 +145,39 @@ export default function TermsConditions() {
         </div>
 
         {/* Acceptance Notice */}
-        <div className="mt-10 rounded-3xl p-8 border border-[var(--coral)]/20 bg-[var(--coral)]/5 text-center">
-          <h3 className="font-display text-2xl font-bold mb-3">
+        <div className="mt-10 rounded-3xl p-8 border border-[var(--coral)]/20 bg-[var(--coral)]/5">
+          <h3 className="font-display text-2xl font-bold mb-3 text-center">
             Acceptance of Terms
           </h3>
 
-          <p className="text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-            Submission of an order constitutes acceptance of these Terms &
-            Conditions. If you disagree with any provision, such disagreement
-            must be communicated in writing before order confirmation and
-            service commencement.
-          </p>
+          <div className="flex justify-center">
+            <p className="max-w-3xl text-center text-muted-foreground leading-relaxed">
+              Submission of an order constitutes acceptance of these Terms & Conditions.
+              If you disagree with any provision, such disagreement must be communicated
+              in writing before order confirmation and service commencement.
+            </p>
+          </div>
         </div>
 
         {/* CTA */}
-        <div className="mt-16 rounded-[36px] bg-[var(--primary)] p-10 md:p-14 text-center text-[var(--primary-foreground)]">
-          <h2 className="font-display text-4xl md:text-5xl font-bold mb-4">
-            Need Further Clarification?
-          </h2>
+<div className="mt-16 rounded-[36px] bg-[var(--primary)] p-10 md:p-14 flex flex-col items-center gap-6">
+  <h2 className="font-display text-4xl md:text-5xl font-bold text-center text-white">
+    Need Further Clarification?
+  </h2>
 
-          <p className="mt-6 mx-auto opacity-90 ">
-            Contact our team regarding service policies, business agreements,
-            franchise opportunities, customer claims, or legal enquiries.
-          </p>
+  <p className="max-w-2xl text-center text-white/90 leading-relaxed">
+    Contact our team regarding service policies, business agreements,
+    franchise opportunities, customer claims, or legal enquiries.
+  </p>
 
-          <a
-            href="/contact"
-            className="group inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-semibold transition-all hover:-translate-y-1"
-          >
-            Contact Wash-E Laundry
-
-            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-          </a>
-        </div>
+  <a
+    href="/contact"
+    className="group inline-flex items-center gap-2 bg-white text-black px-8 py-4 rounded-full font-semibold transition-all hover:-translate-y-1"
+  >
+    Contact Wash-E Laundry
+    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+  </a>
+</div>
       </div>
     </main>
   );

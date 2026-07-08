@@ -18,7 +18,7 @@ export function Process() {
     <section id="process" className="relative py-24 md:py-32 px-5 bg-[var(--surface-2)]/60 scroll-mt-24">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16 max-w-3xl mx-auto">
-          <div className="font-mono-cap text-[11px] text-[var(--coral)] mb-4">How it works</div>
+          <div className="font-mono-cap text-[15px] text-[var(--coraldark)] mb-4">How it works</div>
           <h2 className="font-display font-medium text-4xl md:text-6xl leading-[1.02] tracking-[-0.03em]">
             From dirty to pristine <em className="italic text-[var(--primary)]">in 7 steps 
 </em>.

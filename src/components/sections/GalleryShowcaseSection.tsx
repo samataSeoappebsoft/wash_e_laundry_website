@@ -47,7 +47,7 @@ export function GalleryShowcase() {
         {/* Heading */}
 
         <div className="text-center max-w-3xl mx-auto">
-          <span className="font-mono-cap text-[11px] text-[var(--coral)]">
+          <span className="font-mono-cap text-[15px] text-[var(--coraldark)]">
             VISUAL SHOWCASE
           </span>
 

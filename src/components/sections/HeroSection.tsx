@@ -25,7 +25,7 @@ export function Hero() {
     items-center"
       >
         <div className="lg:col-span-7 relative">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/30 text-[var(--coral)] font-mono-cap text-[11px] mb-7">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/30 text-[var(--coraldark)] font-mono-cap text-[15px] mb-7">
             <span className="w-1.5 h-1.5 rounded-full bg-[var(--coral)] pulse-dot" />
             West Bengal's Trusted Laundry & Commercial Linen Care Partner
           </div>
@@ -109,15 +109,17 @@ export function Hero() {
     text-sm"
           >
             <div className="flex -space-x-2">
-              {[0, 1, 2, 3].map((i) => (
+              {[0, 1, 2, 3, 4].map((i) => (
                 <div
                   key={i}
                   className="w-9 h-9 rounded-full border-2 border-[var(--background)] shadow-soft"
                   style={{
-                    background:
-                      i % 2
-                        ? `oklch(0.72 0.18 ${30 + i * 8})`
-                        : `oklch(0.42 0.11 ${150 + i * 6})`,
+                    // background:
+                    //   i % 2
+                    //     ? `oklch(0.72 0.18 ${30 + i * 8})`
+                    //     : `oklch(0.42 0.11 ${150 + i * 6})`,
+
+                    background: "oklch(0.42 0.11 155)",
                   }}
                 />
               ))}
@@ -206,7 +208,7 @@ export function Hero() {
                 Live order
               </span>
               <span className="font-mono-cap text-[11px] text-muted-foreground">
-                #DHU·40128
+                #Wash_e 45%
               </span>
             </div>
             <div className="mt-3 font-display text-2xl font-bold leading-tight">

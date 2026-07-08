@@ -44,25 +44,19 @@ export function AboutValues() {
 
       <div className="max-w-7xl mx-auto">
         {/* Heading Section */}
-        <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coral)] font-mono-cap text-[11px] uppercase tracking-[0.25em]">
-            Our Values
-          </div>
+<div className="max-w-3xl mx-auto text-center flex flex-col gap-4">
+  <div className="inline-flex self-center items-center gap-2 px-4 py-2 rounded-full bg-[var(--coral)]/10 border border-[var(--coral)]/20 text-[var(--coraldark)] font-mono-cap text-[15px] uppercase tracking-[0.25em]">
+    Our Values
+  </div>
 
-          <h2 className="mt-6 font-display text-[clamp(2.8rem,5vw,4.8rem)] leading-[0.95] tracking-[-0.03em] text-[var(--ink)]">
-            Principles that guide
-            <br />
-            every garment we touch.
-          </h2>
+  <h2 className="font-display text-[clamp(2.8rem,5vw,4.8rem)] leading-[0.95] tracking-[-0.03em] text-[var(--ink)]">
+    Principles that guide every garment we touch.
+  </h2>
 
-          <p className="mt-6 text-lg leading-relaxed text-muted-foreground mx-auto">
-            We believe pristineness isn't a luxury - it's a standard. Wash-E
-            brings institutional-grade laundry care to corporates, hotels,
-            hostels, and businesses across the city. Every pickup, every
-            delivery, every fold - is The Art of Pristine. And soon, that art
-            comes to your doorstep too.
-          </p>
-        </div>
+  <p className="text-lg leading-relaxed text-muted-foreground mx-auto">
+    We believe pristineness isn't a luxury. It's a standard. Wash-E brings institutional grade laundry care to corporates, hotels, hostels, and businesses across the city. Every pickup, every delivery, every fold is The Art of Pristine. And soon, that art comes to your doorstep too.
+  </p>
+</div>
 
         {/* Values Grid */}
         <div className="mt-20 grid md:grid-cols-2 xl:grid-cols-4 gap-6">

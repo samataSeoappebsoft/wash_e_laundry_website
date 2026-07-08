@@ -21,14 +21,12 @@ export function GalleryBehindScenes() {
       <div className="max-w-7xl mx-auto">
         {/* Heading */}
         <div className="max-w-3xl mx-auto text-center">
-          <span className="font-mono-cap text-[11px] uppercase tracking-[0.25em] text-[var(--coral)]">
+          <span className="font-mono-cap text-[15px] uppercase tracking-[0.25em] text-[var(--coraldark)]">
             Behind The Scenes
           </span>
 
           <h2 className="mt-4 font-display font-medium text-[clamp(2rem,5vw,4.5rem)] leading-tight">
-            A glimpse into
-            <br />
-            our everyday work.
+            A glimpse into our everyday work.
           </h2>
 
           <p className="mt-6 text-base md:text-lg text-muted-foreground leading-relaxed">

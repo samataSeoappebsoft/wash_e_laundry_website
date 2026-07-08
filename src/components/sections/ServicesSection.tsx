@@ -60,7 +60,7 @@ export function Services() {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div className="max-w-2xl">
-            <div className="font-mono-cap text-[11px] text-[var(--coral)] mb-4">Our menu · 06 services</div>
+            <div className="font-mono-cap text-[15px] text-[var(--coraldark)] mb-4">Our menu · 06 services</div>
             <h2 className="font-display font-medium text-4xl md:text-6xl leading-[1.02] tracking-[-0.03em]">
               From everyday hampers to <em className="italic text-[var(--primary)]">heirloom silks</em>.
             </h2>

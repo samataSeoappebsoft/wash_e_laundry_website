@@ -19,7 +19,7 @@ export function CitiesBand() {
     <section id="stores" className="py-24 md:py-32 px-5">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
         <div className="lg:col-span-5">
-          <div className="font-mono-cap text-[11px] text-[var(--coral)] mb-4">Coverage · 2 cities.. More Coming Soon</div>
+          <div className="font-mono-cap text-[15px] text-[var(--coraldark)] mb-4">Coverage · 2 cities.. More Coming Soon</div>
           <h2 className="font-display font-medium text-4xl md:text-5xl leading-[1.02] tracking-[-0.03em]">
             A neighbourhood store, <em className="italic text-[var(--primary)]">right around the corner</em>.
           </h2>

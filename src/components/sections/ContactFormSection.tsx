@@ -13,7 +13,7 @@ import GoogleMap from "../sections/GoogleMap";
 
 export function ContactForm() {
   return (
-    <section id="contact-form" className="relative py-32 px-5 overflow-hidden">
+   <section id="contact-form" className="relative py-32 overflow-hidden">
       {/* Background Decorations */}
 
       <div className="absolute inset-0 pointer-events-none">
@@ -22,19 +22,17 @@ export function ContactForm() {
         <div className="absolute right-0 bottom-20 w-96 h-96 rounded-full bg-[var(--coral)]/10 blur-3xl" />
       </div>
 
-      <div className="max-w-7xl mx-auto relative z-10">
+     <div className="max-w-7xl mx-auto px-5 relative z-10">
         <div className="grid lg:grid-cols-12 gap-10 items-start">
           {/* Left Side */}
 
           <div className="lg:col-span-7">
-            <span className="font-mono-cap text-[11px] text-[var(--coral)]">
+            <span className="font-mono-cap text-[15px] text-[var(--coraldark)]">
               SEND A MESSAGE
             </span>
 
             <h2 className="mt-4 font-display text-[clamp(2.8rem,5vw,5rem)] leading-[0.92]">
-              Tell us how we
-              <br />
-              can help you.
+              Tell us how we can help you.
             </h2>
 
             <p className="mt-6 text-lg text-muted-foreground max-w-2xl leading-relaxed">
@@ -231,19 +229,33 @@ export function ContactForm() {
             </div>
 
             {/* Map Placeholder */}
+{/* <section className="relative left-1/2 right-1/2 w-screen -translate-x-1/2">
+  <div className="relative h-[500px] overflow-hidden">
+    <GoogleMap />
 
-            <div className="relative overflow-hidden rounded-[32px] border border-[var(--ink)]/10 shadow-soft w-full h-64 object-cover">
-              <GoogleMap />
+    <div className="absolute inset-0 bg-black/20 pointer-events-none" />
 
-              <div className="absolute inset-0 bg-black/20" />
+    <div className="absolute bottom-6 left-6 z-10 bg-white rounded-full px-5 py-3 font-semibold">
+      Visit Our Office
+    </div>
+  </div> */}
 
-              <div className="absolute bottom-6 left-6 bg-white rounded-full px-5 py-3 font-semibold">
-                Visit Our Office
-              </div>
-            </div>
           </div>
-        </div>
       </div>
-    </section>
+    </div>
+
+    {/* Full Width Google Map */}
+<div className="relative mt-20 px-5">
+  <div className="relative h-[600px] overflow-hidden rounded-[32px]">
+    <GoogleMap />
+
+    <div className="absolute inset-0 bg-black/20 pointer-events-none" />
+
+    <div className="absolute bottom-8 left-8 z-10 bg-white rounded-full px-6 py-3 shadow-lg">
+      Visit Our Office
+    </div>
+  </div>
+</div>
+  </section>
   );
 }

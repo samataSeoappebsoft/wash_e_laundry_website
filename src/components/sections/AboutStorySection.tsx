@@ -7,14 +7,12 @@ export function AboutStory() {
         {/* Label */}
 
         <div className="text-center">
-          <span className="font-mono-cap text-[11px] tracking-[0.2em] uppercase text-[var(--coral)]">
+          <span className="font-mono-cap text-[15px] tracking-[0.2em] uppercase text-[var(--coraldark)]">
             Our Story
           </span>
 
           <h2 className="mt-5 font-display text-[clamp(3rem,6vw,5.5rem)] leading-[0.95] tracking-[-0.04em]">
-            One Promise. Exceptional Care
-            <br />
-            The Art of Pristine.
+            One Promise. Exceptional Care The Art of Pristine.
           </h2>
         </div>
 
